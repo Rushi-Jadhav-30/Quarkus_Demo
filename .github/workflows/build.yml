@@ -17,4 +17,4 @@ jobs:
           java-version: '21'
           cache: maven
       - name: Build and test
-        run: bash mvnw -B verify
+        run: mvn -B verify
